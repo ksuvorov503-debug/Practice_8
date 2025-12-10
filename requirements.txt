@@ -1,0 +1,5 @@
+PyQt6==6.6.0
+Jinja2==3.1.2
+weasyprint==58.3
+python-docx==0.8.12
+Pillow==10.1.0
